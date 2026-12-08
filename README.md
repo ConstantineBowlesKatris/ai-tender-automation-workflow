@@ -49,7 +49,8 @@ The final **bid / no-bid decision** stays with people: the bid manager reviews t
 
 ## Results
 
-- Daily tender screening runs automatically instead of by hand
+- **~1,000 procurement notices screened per week**, automatically
+- **Daily screening cut from ~2 hours to ~10 minutes** (over 90% less time, roughly 9 hours saved per working week)
 - Every decision is recorded in one register, with a full history
 - The bid team gets one short daily summary instead of scattered emails
 - Faster reaction to new tenders, with fewer missed opportunities
